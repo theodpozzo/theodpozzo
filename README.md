@@ -21,22 +21,22 @@ I create software and simulations that make data actionable. From traffic-light 
 
 ## 📌 Featured Projects
 
-### [C-Traffic-Simulation](https://github.com/theodpozzo/C-Traffic-Simulation) 🛣️
+### [C-Traffic-Simulation](https://github.com/theodpozzo/C-Traffic-Simulation)
 A probabilistic traffic-flow simulator in **C**, modeling junction queues and green-light scheduling. Perfect for anyone who wants to see queues in action (without getting stuck in one).  
 
-### [Cocktailed-Android-App](https://github.com/theodpozzo/Cocktailed-Android-App) 🍹
+### [Cocktailed-Android-App](https://github.com/theodpozzo/Cocktailed-Android-App)
 An Android app in **Java** that recommends cocktails based on user taste. Think of it as best friend who took mixology lessons.  
 
-### [livability-index](https://github.com/theodpozzo/livability-index) 🏙️
+### [livability-index](https://github.com/theodpozzo/livability-index)
 First Class Bachelor's Dissertation :) Interactive **JavaScript**-based visualisation of London’s postcode-level livability. Crime, air quality, transport and education data as layers on a map.  
 
-### [TfL-Departures-Board](https://github.com/theodpozzo/TfL-Departures-Board) 🚇
+### [TfL-Departures-Board](https://github.com/theodpozzo/TfL-Departures-Board)
 A real-time **JavaScript** Chrome (Firefox _soon_) extension pulling data from TfL APIs. Never miss your tube by [downloading my extension](https://chromewebstore.google.com/detail/tfl-departures-board/kaohefnnnakeiehocceballiglchancl).  
 
-### [Haskell-Compiler-and-Interpreter](https://github.com/theodpozzo/Haskell-Compiler-and-Interpreter) 🧩
+### [Haskell-Compiler-and-Interpreter](https://github.com/theodpozzo/Haskell-Compiler-and-Interpreter)
 A **Haskell** project implementing a simple compiler and interpreter. Functional programming magic.  
 
-### [Hong-Kong-and-Shenzhen-Stock-Market-Analysis](https://github.com/theodpozzo/Hong-Kong-and-Shenzhen-Stock-Market-Analysis) 📈
+### [Hong-Kong-and-Shenzhen-Stock-Market-Analysis](https://github.com/theodpozzo/Hong-Kong-and-Shenzhen-Stock-Market-Analysis)
 A **Jupyter Notebook** exploring time-series correlations between Hong Kong and Shenzhen stock markets. Predictive models and clean data pipelines included.
 
 ---
